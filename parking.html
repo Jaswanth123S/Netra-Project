@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Parking Slot Allocation</title>
+</head>
+<body>
+    <h2>Parking Slot Allocation</h2>
+
+    Vehicle number: <input type="text" id="vno">
+    <br><br>
+
+    Vehicle type:
+    <select id="type">
+        <option value="car">Car</option>
+        <option value="bus">Bus</option>
+        <option value="bike">Bike</option>
+    </select>
+    <br><br>
+
+    Slot number: <input type="text" id="slot">
+    <br><br>
+
+    <button onclick="allocateSlot()">Allocate</button>
+
+    <p id="results"></p>
+
+    <script>
+        function allocateSlot() {
+            var vno = document.getElementById("vno").value.trim();
+            var type = document.getElementById("type").value;
+            var slot = document.getElementById("slot").value.trim();
+
+            if (vno === "" || slot === "" || type === "") {
+                document.getElementById("results").innerHTML = "Please provide all details.";
+            } else {
+                document.getElementById("results").innerHTML =
+                    "Slot allocated successfully for vehicle number: " + vno +
+                    " of type: " + type + " at slot number: " + slot;
+            }
+            let v="Arun";
+            console.log(v.toLowerCase());
+            console.log(v.toUpperCase());
+            console.log(v.length);
+            console.log(v.charAt(0));
+            console.log(v.indexOf("u"));
+            console.log(v.slice(1, 4));
+            console.log(v.replace("Arun", "Kumar"));
+            let today = new Date();
+            console.log(today.getFullYear());
+            console.log(today.getMonth());
+            console.log(today.getDate());
+            console.log(today.getDay());
+            console.log(today.getHours());
+            console.log(today.getMinutes());
+            console.log(today.getSeconds());
+            console.log(today.toDateString());
+            console.log(today.toTimeString());
+            console.log(Math.sqrt(16));
+            console.log(Math.pow(2, 3));
+            console.log(Math.round(4.7));
+            console.log(Math.floor(4.7));
+            console.log(Math.ceil(4.3));
+            console.log(Math.sqrt(25));
+            console.log(Math.max(1, 2, 3, 4, 5));
+            console.log(Math.min(1, 2, 3, 4, 5));
+            console.log(Math.random());
+            let marks=75;
+            var result=marks>=60?"Pass":"Fail";
+            console.log(result);
+        }
+    </script>
+</body>
+</html>
